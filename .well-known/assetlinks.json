@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.lukelangleyai.meetingcopilot",
+    "sha256_cert_fingerprints": ["8F:D7:BD:9D:3A:15:BB:A6:54:9A:01:CF:7A:AF:BE:34:38:F9:41:BB:53:4C:60:A3:63:C6:4D:CC:3B:36:18:5F"]
+  }
+}]
